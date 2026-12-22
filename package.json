@@ -1,0 +1,18 @@
+{
+  "name": "llm-retry-lite",
+  "version": "1.0.0",
+  "description": "Retry flaky LLM and API calls with exponential backoff, jitter, Retry-After support and AbortSignal. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/t.test.js" },
+  "keywords": ["retry","backoff","llm","openai","anthropic","429","rate-limit","fetch","ai"],
+  "author": "Ahmad Hassan Khan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/llm-retry-lite.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/llm-retry-lite#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/llm-retry-lite/issues" },
+  "engines": { "node": ">=18" }
+}
